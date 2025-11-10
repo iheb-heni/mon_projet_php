@@ -1,13 +1,17 @@
 <?php
-class HomeController {
+namespace App\Controllers;
+
+use App\Core\BaseController;
+
+class HomeController extends BaseController {
     public function index() {
-        $title = "Accueil";
-        $welcome_message = "Bienvenue sur notre site !";
+        $data = [
+            'title' => "Accueil",
+            'welcome_message' => "Bienvenue sur notre site !",
+            'csrf_token' => $this->generateCsrfToken()
+        ];
         
-        // Inclure la vue
-        require_once '../app/views/layouts/header.php';
-        require_once '../app/views/home.php';
-        require_once '../app/views/layouts/footer.php';
+        $this->view('home', $data);
     }
 }
 ?>

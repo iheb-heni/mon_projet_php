@@ -1,0 +1,7 @@
+{"datetime":"2025-11-09 21:48:50","level":"ERROR","message":"Erreur d'insertion","ip":"::1","user":"guest","url":"\/register"}
+{"datetime":"2025-11-09 21:48:50","level":"ERROR","message":"\u00c9chec insertion utilisateur","ip":"::1","user":"guest","url":"\/register"}
+{"datetime":"2025-11-09 21:48:58","level":"ERROR","message":"Erreur d'insertion","ip":"::1","user":"guest","url":"\/register"}
+{"datetime":"2025-11-09 21:48:58","level":"ERROR","message":"\u00c9chec insertion utilisateur","ip":"::1","user":"guest","url":"\/register"}
+{"datetime":"2025-11-09 21:50:47","level":"ERROR","message":"Erreur d'insertion","ip":"::1","user":"guest","url":"\/register"}
+{"datetime":"2025-11-09 21:50:47","level":"ERROR","message":"\u00c9chec insertion utilisateur","ip":"::1","user":"guest","url":"\/register"}
+{"datetime":"2025-11-09 21:52:16","level":"ERROR","message":"Erreur de mise \u00e0 jour","ip":"::1","user":"guest","url":"\/login"}
